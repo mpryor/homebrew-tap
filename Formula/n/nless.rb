@@ -1,8 +1,8 @@
 class Nless < Formula
   desc "TUI pager for exploring and analyzing tabular data"
   homepage "https://github.com/mpryor/nothing-less"
-  url "https://github.com/mpryor/nothing-less/releases/download/2.1.1/nothing_less-2.1.1.tar.gz"
-  sha256 "10f54d8ed53a3f950e02b9ab3af134b716a328fcadbb150b9b4e08b1bf9bc25b"
+  url "https://github.com/mpryor/nothing-less/releases/download/2.1.2/nothing_less-2.1.2.tar.gz"
+  sha256 "b1b78cd5950e09a3c600a5c88fbdc73737bdbac17e2076b33bc23a7c0cb85183"
   license "MIT"
 
   depends_on "rust" => :build
